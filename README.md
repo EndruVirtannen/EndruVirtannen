@@ -8,13 +8,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Photovoltaics-FBBF24?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/PLC%20Programming-F472B6?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Custom%20Software-A78BFA?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Energy%20%2B%20IT-34D399?style=flat-square&labelColor=0d1117" />
-</p>
-
 <br/>
 
 <h2 align="center">About</h2>
@@ -119,18 +112,6 @@
 
 <p align="center">
   <em>Explore the <a href="https://github.com/EndruVirtannen?tab=repositories">full repository list</a>.</em>
-</p>
-
-<br/>
-
-<h2 align="center">Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EndruVirtannen&bg_color=0d1117&color=A78BFA&line=F472B6&point=ffffff&area=true&hide_border=true&radius=8" width="98%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EndruVirtannen&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=ffffff&langs_count=8" height="170" />
 </p>
 
 <br/>
