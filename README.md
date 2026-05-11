@@ -14,8 +14,6 @@
 
 - 🇸🇰 Based in Slovakia
 - 👔 **CEO @ ONVI s.r.o.** — building tools and products at the intersection of automation, markets, and the web
-- 📈 Currently obsessed with **Polymarket** — copy-trading bots, on-chain signal analysis, micro-edges
-- 🛠 Polyglot operator: comfortable across the stack — backend, frontend, infra, data
 - 💬 Reach me: [ondrej.vido@gmail.com](mailto:ondrej.vido@gmail.com)
 - ⚡ Fun fact: I prefer shipping a small thing today over planning a perfect thing for next month
 
