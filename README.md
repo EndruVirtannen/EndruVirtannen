@@ -1,73 +1,68 @@
 <h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hey!%20I%20am%20@EndruVirtannen&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Ondrej%20Vido&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=CEO%20%40%20ONVI%20s.r.o.&descSize=20&descAlignY=62&animation=fadeIn" />
 </h1>
 
 <p align="center">
   <a href="https://github.com/EndruVirtannen">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=CEO+%40+ONVI+s.r.o.;Polymarket+%2F+prediction+markets;Python+%E2%80%A2+TypeScript+%E2%80%A2+Web3;Always+shipping+something." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Founder.+Builder.+Operator.;Automation+%C2%B7+Markets+%C2%B7+The+Web;Always+shipping+something." alt="Typing animation" />
   </a>
 </p>
 
----
-
-### 👋 About me
-
-- 🇸🇰 Based in Slovakia
-- 👔 **CEO @ ONVI s.r.o.** — building tools and products at the intersection of automation, markets, and the web
-- 💬 Reach me: [ondrej.vido@gmail.com](mailto:ondrej.vido@gmail.com)
-- ⚡ Fun fact: I prefer shipping a small thing today over planning a perfect thing for next month
-
----
-
-### 🧰 Languages & Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" />
-  <img src="https://img.shields.io/badge/Polygon-7B3FE4?style=for-the-badge&logo=polygon&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<p align="center">
+  <a href="mailto:ondrej.vido@gmail.com">
+    <img src="https://img.shields.io/badge/Email-A78BFA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" />
+  </a>
+  <a href="https://github.com/EndruVirtannen">
+    <img src="https://img.shields.io/badge/GitHub-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
+  </a>
+  <img src="https://img.shields.io/badge/Slovakia-A78BFA?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0d1117" />
 </p>
 
----
+<br/>
 
-### 🔭 What I'm building
+<h2 align="center">About</h2>
 
-- 🤖 **Polycopy** — live Polymarket copy-trading bot with web dashboard, slippage tracking, virtual portfolios → [POLYCOPY](https://github.com/EndruVirtannen/POLYCOPY)
-- 📊 Tools that turn on-chain trader activity into actionable signals
-- ⚙️ Small focused systems: clean architecture, async Python, real-time UIs
+<p align="center" style="max-width:720px; margin:0 auto;">
+  CEO at <strong>ONVI&nbsp;s.r.o.</strong> &mdash; I build tools and products at the intersection of automation, software, and the web.
+  Most of what I ship is born from needing it myself; if it ends up useful for someone else, that's the bonus.
+</p>
 
----
+<br/>
 
-### 📊 GitHub stats
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EndruVirtannen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA&text_color=ffffff" height="170" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,nodejs,fastapi,react,nextjs,tailwind,postgres,sqlite,docker,solidity,git,vscode&theme=dark" />
+</p>
+
+<br/>
+
+<h2 align="center">Projects</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FEndruVirtannen&label=Public%20repositories&query=%24.public_repos&color=A78BFA&style=for-the-badge&labelColor=0d1117&logo=github&logoColor=A78BFA" />
+  <img src="https://img.shields.io/github/followers/EndruVirtannen?label=Followers&style=for-the-badge&color=F472B6&labelColor=0d1117&logo=github&logoColor=F472B6" />
+</p>
+
+<p align="center">
+  <em>See <a href="https://github.com/EndruVirtannen?tab=repositories">all repositories</a> for the rest.</em>
+</p>
+
+<br/>
+
+<h2 align="center">Stats</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=EndruVirtannen&show_icons=true&hide=contribs,issues&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA&text_color=ffffff" height="170" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EndruVirtannen&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=ffffff" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=EndruVirtannen&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=EndruVirtannen&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA&sideLabels=A78BFA&sideNums=ffffff&dates=A78BFA" />
 </p>
 
----
-
-### 🎯 Why I code
-
-I treat code like a workshop, not a job. I'm drawn to small problems where the answer compounds — markets, automation, latency-sensitive systems. Most of my repos are tools I needed myself; if someone else finds them useful, even better.
-
----
+<br/>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" />
 </p>
