@@ -103,19 +103,6 @@
 
 <br/>
 
-<h2 align="center">Projects</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FEndruVirtannen&label=Public%20projects&query=%24.public_repos&color=A78BFA&style=for-the-badge&labelColor=0d1117&logo=github&logoColor=A78BFA" />
-  <img src="https://img.shields.io/github/followers/EndruVirtannen?label=Followers&style=for-the-badge&color=F472B6&labelColor=0d1117&logo=github&logoColor=F472B6" />
-</p>
-
-<p align="center">
-  <em>Explore the <a href="https://github.com/EndruVirtannen?tab=repositories">full repository list</a>.</em>
-</p>
-
-<br/>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30&height=120&section=footer&text=ONVI%20s.r.o.&fontColor=ffffff&fontSize=18&fontAlignY=70" />
 </p>
