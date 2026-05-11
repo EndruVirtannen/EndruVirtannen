@@ -4,15 +4,15 @@
 
 <p align="center">
   <a href="https://github.com/EndruVirtannen">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=900&color=A78BFA&center=true&vCenter=true&width=720&height=44&lines=Founder.+Builder.+Operator.;Smart+Automation+%E2%80%A2+SCADA+%E2%80%A2+Mobile+Apps;Custom+Software+for+Real+Industry;Always+shipping+something." alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=44&lines=Founder.+Builder.+Operator.;Bridging+Energy+and+IT;Solar+PV+%E2%80%A2+PLC+%E2%80%A2+Custom+Software;Always+shipping+something." alt="Typing animation" />
   </a>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Photovoltaics-FBBF24?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/PLC%20Programming-F472B6?style=flat-square&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/Custom%20Software-A78BFA?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Industrial%20Automation-F472B6?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Internal%20Systems-60A5FA?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Mobile%20Apps-34D399?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Energy%20%2B%20IT-34D399?style=flat-square&labelColor=0d1117" />
 </p>
 
 <br/>
@@ -20,9 +20,9 @@
 <h2 align="center">About</h2>
 
 <p align="center">
-  CEO at <a href="https://www.onvi.sk"><strong>ONVI&nbsp;s.r.o.</strong></a> &mdash; we build custom software for industry and business:
-  internal systems, web applications, mobile apps, and smart automation that actually plugs into the
-  physical world. We treat code like a workshop, not a factory.
+  CEO at <a href="https://www.onvi.sk"><strong>ONVI&nbsp;s.r.o.</strong></a> &mdash; we design and deliver
+  <strong>photovoltaic power plants</strong> and the <strong>software</strong> that runs them.
+  Our edge is bridging two worlds that rarely talk to each other &mdash; <em>energy</em> and <em>IT</em>.
 </p>
 
 <p align="center">
@@ -35,27 +35,35 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="220"><strong>ONVI s.r.o.</strong><br/><sub>CEO &amp; Founder</sub></td>
+    <td align="center" width="240"><strong>ONVI s.r.o.</strong><br/><sub>CEO &amp; Founder &mdash; current</sub></td>
     <td>
-      Software house focused on bespoke products for businesses that don't fit off-the-shelf tools.
-      Web apps, internal systems, mobile apps, and automation layers that wire software into real
-      industrial workflows.
+      Designing and building <strong>photovoltaic power plants</strong> and the
+      <strong>software platforms</strong> that operate them. The goal: bridge two worlds
+      &mdash; energy and IT &mdash; so plants are not only built well, but monitored, optimized,
+      and managed by modern software end-to-end.
     </td>
   </tr>
   <tr>
-    <td align="center"><strong>HUCIN, s.r.o.</strong><br/><sub>Software / Automation</sub></td>
+    <td align="center"><strong>JV Energy s.r.o.</strong><br/><sub>PV Project Manager</sub></td>
     <td>
-      Designed and integrated smart automation solutions: <strong>SCADA</strong> control systems,
-      device communication, custom dashboards, and full-stack <strong>mobile applications</strong>
-      that operators actually used on the floor. Brought modern software practices into an
-      industrial-engineering environment.
+      Led <strong>photovoltaic projects</strong> from feasibility through delivery: site studies,
+      technical design, supplier and contractor coordination, schedule and budget ownership,
+      and commissioning. Owned the project lifecycle of solar installations.
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>PowerService Int s.r.o.</strong><br/><sub>PLC Programmer</sub></td>
+    <td>
+      Programmed and commissioned <strong>PLC</strong> control systems for industrial customers.
+      Wrote control logic, integrated sensors and field devices, and built HMI screens. This is
+      where I learned the language of the physical layer that today plugs into ONVI's software.
     </td>
   </tr>
   <tr>
     <td align="center"><strong>Independent Projects</strong></td>
     <td>
-      Trading automation, data pipelines, real-time dashboards, scraping &amp; signal-analysis tools,
-      web-3 experiments. Most of my repos are tools I needed myself.
+      Trading automation, data pipelines, real-time dashboards, scraping &amp; signal-analysis tools.
+      Most of my repos are tools I needed myself.
     </td>
   </tr>
 </table>
@@ -67,24 +75,24 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/64/factory.png" /><br/>
-      <strong>Industrial Automation</strong><br/>
-      <sub>SCADA · PLC integration · device protocols</sub>
+      <img src="https://img.icons8.com/fluency/64/solar-panel.png" /><br/>
+      <strong>Photovoltaic Plants</strong><br/>
+      <sub>design · delivery · commissioning</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/64/smartphone-tablet.png" /><br/>
-      <strong>Mobile Apps</strong><br/>
-      <sub>iOS &amp; Android · operator tools · field apps</sub>
+      <img src="https://img.icons8.com/fluency/64/electrical-threshold.png" /><br/>
+      <strong>PLC &amp; Control</strong><br/>
+      <sub>industrial logic · HMIs · field integration</sub>
     </td>
     <td align="center" width="25%">
       <img src="https://img.icons8.com/fluency/64/cloud-development.png" /><br/>
-      <strong>Web Platforms</strong><br/>
-      <sub>internal systems · dashboards · APIs</sub>
+      <strong>Energy Software</strong><br/>
+      <sub>monitoring · dashboards · APIs</sub>
     </td>
     <td align="center" width="25%">
       <img src="https://img.icons8.com/fluency/64/robot.png" /><br/>
-      <strong>Smart Solutions</strong><br/>
-      <sub>data pipelines · AI integration · custom tooling</sub>
+      <strong>Smart Automation</strong><br/>
+      <sub>data pipelines · AI · custom tooling</sub>
     </td>
   </tr>
 </table>
