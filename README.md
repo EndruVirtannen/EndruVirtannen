@@ -3,21 +3,6 @@
 </h1>
 
 <p align="center">
-  <a href="https://www.onvi.sk">
-    <img src="./onvi-logo.png" alt="ONVI s.r.o." width="380" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.onvi.sk">
-    <img src="https://img.shields.io/badge/www.onvi.sk-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" />
-  </a>
-  <a href="mailto:ondrej.vido@gmail.com">
-    <img src="https://img.shields.io/badge/ondrej.vido%40gmail.com-F472B6?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0d1117" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://github.com/EndruVirtannen">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=900&color=A78BFA&center=true&vCenter=true&width=720&height=44&lines=Founder.+Builder.+Operator.;Smart+Automation+%E2%80%A2+SCADA+%E2%80%A2+Mobile+Apps;Custom+Software+for+Real+Industry;Always+shipping+something." alt="Typing animation" />
   </a>
