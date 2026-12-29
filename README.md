@@ -2,7 +2,7 @@
   <a href="https://www.onvi.sk">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
-      <img src="assets/hero.webp" width="100%" alt="Ondrej Vido. I build software products and energy systems.">
+      <img src="assets/banner.webp" width="100%" alt="Ondrej Vido. I build software products and energy systems.">
     </picture>
   </a>
 </p>
