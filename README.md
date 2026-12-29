@@ -1,108 +1,66 @@
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30&height=240&section=header&text=Ondrej%20Vido&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=CEO%20%40%20ONVI%20s.r.o.&descSize=22&descAlignY=62&animation=fadeIn" />
-</h1>
-
 <p align="center">
-  <a href="https://github.com/EndruVirtannen">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=44&lines=Founder.+Builder.+Operator.;Bridging+Energy+and+IT;Solar+PV+%E2%80%A2+PLC+%E2%80%A2+Custom+Software;Always+shipping+something." alt="Typing animation" />
+  <a href="https://www.onvi.sk">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
+      <img src="assets/hero.webp" width="100%" alt="Ondrej Vido. I build software products and energy systems.">
+    </picture>
   </a>
 </p>
 
-<br/>
+I'm the founder and CEO of [**ONVI s.r.o.**](https://www.onvi.sk) in Bratislava. We design, build and run our own apps, write custom software for companies, and put solar and batteries on real roofs.
 
-<h2 align="center">About</h2>
+## Our products
 
-<p align="center">
-  CEO at <a href="https://www.onvi.sk"><strong>ONVI&nbsp;s.r.o.</strong></a> &mdash; we design and deliver
-  <strong>photovoltaic power plants</strong> and the <strong>software</strong> that runs them.
-  Our edge is bridging two worlds that rarely talk to each other &mdash; <em>energy</em> and <em>IT</em>.
+<a href="https://tunajdes.sk"><img src="assets/tuna.webp" width="100%" alt="TUNA: compare local services and book online"></a>
+
+**[TUNA](https://tunajdes.sk)** shows local services with prices and free slots on one screen. Customers compare, book, pay and get a QR ticket that opens without a signal. Venues get reservations, check-in and revenue in one place, with no subscription. Available in five languages, launching with its first venues.
+
+`React` `Supabase` `Cloudflare` `Stripe`
+
+<br>
+
+<a href="https://theligoapp.com"><img src="assets/ligo.webp" width="100%" alt="LIGO: your crew finally has its own league"></a>
+
+**[LIGO](https://theligoapp.com)** turns a Friday game with friends into a proper league. Set up a tournament in minutes and the app handles the schedule, tables and rankings. Anyone not playing can predict the results. It covers football, hockey, tennis, basketball, volleyball and esports, from round robin to Swiss system.
+
+<br>
+
+<a href="https://www.onvi.sk/monitor/"><img src="assets/monitor.webp" width="100%" alt="ONVI Monitor: energy that makes its own decisions"></a>
+
+**[ONVI Monitor](https://www.onvi.sk/sluzby/onvi-monitor)** runs a building's solar and battery. A neural network forecasts production and consumption seven days ahead, then the system decides when to store, use or sell energy based on 15-minute spot prices. It also shows why it made each decision.
+
+`GoodWe` `Fronius` `Victron` &nbsp; **[Try the live demo →](https://www.onvi.sk/monitor/)** (simulated data)
+
+## More of our work
+
+<p>
+  <a href="https://supportin.sk"><img src="assets/supportin.webp" width="49%" alt="Support IN: company website"></a>
+  <a href="https://www.onvi.sk/sluzby/3d-video"><img src="assets/studio.webp" width="49%" alt="3D and video: modelled and rendered in Blender"></a>
+</p>
+<p>
+  <a href="https://www.onvi.sk/projekt?projekt=fotovoltika-rodinne-domy"><img src="assets/homes.webp" width="49%" alt="Four homes with solar: 4 × 8.1 kWp and 4 × 5 kWh"></a>
+  <a href="https://www.onvi.sk/projekt?projekt=fotovoltika-administrativna-budova"><img src="assets/office.webp" width="49%" alt="Office building with solar: 16.2 kWp and 10 kWh"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.onvi.sk"><strong>www.onvi.sk</strong></a>
-</p>
+- **[A building that manages its own energy](https://www.onvi.sk/projekt?projekt=riadiaci-system)**: control software running on a mini PC on site, connected to 40 kWp of solar and a 70 kWh battery.
+- **[Former granary complex](https://www.onvi.sk/projekt?projekt=areal-sypky)**: an app built around a photorealistic 3D model of the whole site. In progress.
+- **MBS Building**: website for a construction company.
 
-<br/>
+## What we build with
 
-<h2 align="center">Experience</h2>
+| Layer | Tools |
+|---|---|
+| **Apps** | TypeScript, React, Tailwind CSS, Capacitor for iOS and Android |
+| **Backend** | Cloudflare Workers, Hono, Supabase, PostgreSQL, Stripe |
+| **AI and data** | Python, FastAPI, forecasting models |
+| **Energy** | Modbus, PLC, GoodWe, Fronius, Victron, Tigo |
+| **3D** | Blender |
 
-<table align="center">
-  <tr>
-    <td align="center" width="240"><strong>ONVI s.r.o.</strong><br/><sub>CEO &amp; Founder &mdash; current</sub></td>
-    <td>
-      Designing and building <strong>photovoltaic power plants</strong> and the
-      <strong>software platforms</strong> that operate them. The goal: bridge two worlds
-      &mdash; energy and IT &mdash; so plants are not only built well, but monitored, optimized,
-      and managed by modern software end-to-end.
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>JV Energy s.r.o.</strong><br/><sub>PV Project Manager</sub></td>
-    <td>
-      Led <strong>photovoltaic projects</strong> from feasibility through delivery: site studies,
-      technical design, supplier and contractor coordination, schedule and budget ownership,
-      and commissioning. Owned the project lifecycle of solar installations.
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>PowerService Int s.r.o.</strong><br/><sub>PLC Programmer</sub></td>
-    <td>
-      Programmed and commissioned <strong>PLC</strong> control systems for industrial customers.
-      Wrote control logic, integrated sensors and field devices, and built HMI screens. This is
-      where I learned the language of the physical layer that today plugs into ONVI's software.
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Independent Projects</strong></td>
-    <td>
-      Trading automation, data pipelines, real-time dashboards, scraping &amp; signal-analysis tools.
-      Most of my repos are tools I needed myself.
-    </td>
-  </tr>
-</table>
+## Before ONVI
 
-<br/>
+**JV Energy**, PV project manager: solar projects from feasibility to commissioning.<br>
+**PowerService Int**, PLC programmer: control logic, field devices and HMI screens for industry.
 
-<h2 align="center">What I Build</h2>
+## Have something to build?
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/64/solar-panel.png" /><br/>
-      <strong>Photovoltaic Plants</strong><br/>
-      <sub>design · delivery · commissioning</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/64/electrical-threshold.png" /><br/>
-      <strong>PLC &amp; Control</strong><br/>
-      <sub>industrial logic · HMIs · field integration</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/64/cloud-development.png" /><br/>
-      <strong>Energy Software</strong><br/>
-      <sub>monitoring · dashboards · APIs</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/64/robot.png" /><br/>
-      <strong>Smart Automation</strong><br/>
-      <sub>data pipelines · AI · custom tooling</sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<h2 align="center">Tech Stack</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,nodejs,fastapi,react,nextjs,tailwind,postgres,sqlite,docker,git,linux,bash&theme=dark&perline=14" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,java,kotlin,swift,flutter,figma,vscode&theme=dark&perline=14" />
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30&height=120&section=footer&text=ONVI%20s.r.o.&fontColor=ffffff&fontSize=18&fontAlignY=70" />
-</p>
+Write to [info@onvi.sk](mailto:info@onvi.sk) or see [onvi.sk](https://www.onvi.sk).
